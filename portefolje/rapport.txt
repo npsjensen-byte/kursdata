@@ -1,15 +1,15 @@
-Behandlede handelsdage: 2026-12-01  (kursdata til 2026-12-01)
+Behandlede handelsdage: 2026-12-02  (kursdata til 2026-12-02)
 
 📊 STATUS
-Marked: op
-Position: 2 aktive (REGN -0.59 %, FTNT +1.58 %)
+Marked: ned
+Position: 2 aktive (REGN +1.52 %, FTNT +3.21 %)
 
 🎯 HANDLING
-2026-12-01 KØB PANW @ 394.46  stop 386.57  mål 410.24
-2026-12-01 KØB FTNT @ 143.24  stop 140.38  mål 148.97
-2026-12-01 SÆLG PANW @ 386.57 (-2.00 %) - stop-loss -2%
+2026-12-02 KØB-SIGNAL AMGN (breakout) luk 482.40 - købes ved næste åbning
+2026-12-02 KØB-SIGNAL CSX (breakout) luk 52.58 - købes ved næste åbning
+Venter på køb ved næste åbning: AMGN, CSX
 
 📈 RESULTAT
-Dag: +0.08 %   Benchmark: +1.80 % (QQQ)
-Total siden start: -3.57 %   QQQ siden start: -6.90 %
-Edge vs. marked: +3.33 pct.point
+Dag: +0.75 %   Benchmark: -0.56 % (QQQ)
+Total siden start: -2.84 %   QQQ siden start: -7.42 %
+Edge vs. marked: +4.58 pct.point
