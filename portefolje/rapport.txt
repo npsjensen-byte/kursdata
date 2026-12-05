@@ -1,18 +1,18 @@
-Behandlede handelsdage: 2026-12-03  (kursdata til 2026-12-03)
+Behandlede handelsdage: 2026-12-04  (kursdata til 2026-12-04)
 
 📊 STATUS
-Marked: op
-Position: 3 aktive (REGN +1.80 %, AMGN -0.97 %, CSX +1.09 %)
+Marked: ned
+Position: 3 aktive (REGN +3.58 %, AMGN -0.97 %, CSX +0.48 %)
 
 🎯 HANDLING
-2026-12-03 KØB AMGN @ 482.18  stop 472.54  mål 501.47
-2026-12-03 KØB CSX @ 52.11  stop 51.07  mål 54.19
-2026-12-03 SÆLG FTNT @ 159.02 (+11.02 %) - kursmål (gap over mål)
-2026-12-03 KØB-SIGNAL PANW (breakout) luk 461.91 - købes ved næste åbning
-2026-12-03 KØB-SIGNAL CRWD (breakout) luk 271.62 - købes ved næste åbning
-Venter på køb ved næste åbning: PANW, CRWD
+2026-12-04 KØB PANW @ 461.29  stop 452.06  mål 479.74
+2026-12-04 KØB CRWD @ 270.98  stop 265.56  mål 281.82
+2026-12-04 SÆLG PANW @ 466.61 (+1.15 %) - RSI > 70 (momentum vender)
+2026-12-04 SÆLG CRWD @ 265.56 (-2.00 %) - stop-loss -2%
+2026-12-04 KØB-SIGNAL ADP (breakout) luk 320.06 - købes ved næste åbning
+Venter på køb ved næste åbning: ADP
 
 📈 RESULTAT
-Dag: +1.63 %   Benchmark: +0.89 % (QQQ)
-Total siden start: -1.26 %   QQQ siden start: -6.60 %
-Edge vs. marked: +5.35 pct.point
+Dag: +0.06 %   Benchmark: -2.64 % (QQQ)
+Total siden start: -1.20 %   QQQ siden start: -9.07 %
+Edge vs. marked: +7.87 pct.point
