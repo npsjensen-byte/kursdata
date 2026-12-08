@@ -25,7 +25,7 @@ Simulering:
   Omkostning cost_pct pr. handel (koeb og salg) af beloebet i kr.
 """
 import json, math, sys, os
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 DEFAULT_CFG = {
     "start_capital_dkk": 100000,
@@ -55,6 +55,19 @@ def rows_of(g, t):
     if t in (g.get("synthetic_last_bar") or []) and rows:
         rows = rows[:-1]  # syntetisk sidste bar: vent paa den rigtige
     return rows
+
+
+def final_cutoff(g):
+    """Seneste dato hvis bar er endelig. Koeres eksporten foer 21.00 UTC (fx en forsinket
+    GitHub-koersel midt paa dagen), kan dagens bar vaere ufaerdig - den venter til naeste koersel."""
+    gen = g.get("generated_utc") or ""
+    try:
+        d = datetime.strptime(gen[:16], "%Y-%m-%dT%H:%M")
+    except ValueError:
+        return "9999-12-31"
+    if d.hour >= 21:
+        return d.strftime("%Y-%m-%d")
+    return (d - timedelta(days=1)).strftime("%Y-%m-%d")
 
 
 def ccy(info):
@@ -102,9 +115,10 @@ class Engine:
         self.st = st
         self.cfg = st["config"]
         self.rows = {}
+        cutoff = final_cutoff(g)
         for t in g["tickers"]:
             try:
-                self.rows[t] = rows_of(g, t)
+                self.rows[t] = [r for r in rows_of(g, t) if r["date"] <= cutoff]
             except Exception:
                 pass
         self.events = []  # til opsummering
@@ -161,8 +175,9 @@ class Engine:
         return (brk + rsi)[:n], (brk + rsi)[n:]
 
     def seen_of(self, t):
-        # nye tickers i universet og huller i data: start aldrig foer sidste koersel
-        return max(self.st["seen"].get(t, ""), self.st.get("as_of") or "")
+        # nye tickers i universet og huller i data: start aldrig foer forrige koersels
+        # laveste regiondato ("floor"), saa gamle bars ikke giver gamle signaler
+        return max(self.st["seen"].get(t, ""), self.st.get("floor") or "")
 
     def new_dates(self):
         dates = set()
@@ -259,7 +274,9 @@ class Engine:
                 else:
                     st["history"].append(h)
         st["updated_utc"] = now()
-        st["as_of"] = self.g["as_of"]
+        st["as_of"] = max(st["seen"].values() or [self.g["as_of"]])
+        reg = [v for v in (self.g.get("as_of_region") or {}).values() if v]
+        st["floor"] = min(min(reg), final_cutoff(self.g)) if reg else st.get("floor")
         return new_signals
 
     def exit_check(self, p, b, d, first_day):
@@ -381,7 +398,7 @@ def main():
     if st is None:
         st = new_state(g, DEFAULT_CFG)
         # start live: kun nyeste bar pr. ticker behandles
-        D = g["as_of"]
+        D = min(g["as_of"], final_cutoff(g))
         for t in g["tickers"]:
             older = [r["date"] for r in rows_of(g, t) if r["date"] < D]
             if older:
