@@ -71,12 +71,28 @@ jobs:
           done
           exit 1
 
+      # Signaltest: papirhandel paa mobilsidens signaler (fiktive penge). Fejler den, kører resten videre.
+      - name: Før signaltesten frem
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f kurser/global.json ] || { echo "Ingen global.json"; exit 0; }
+          cp signaltest/state.json signaltest/ny.json
+          if python signaltest.py run kurser/global.json signaltest/ny.json > signaltest/sidste_koersel.txt; then
+            python -c "import json; json.load(open('signaltest/ny.json'))"
+            mv signaltest/ny.json signaltest/state.json
+            cp signaltest/sidste_koersel.txt signaltest/rapport.txt
+            cat signaltest/rapport.txt
+          else
+            echo "::warning::signaltest.py fejlede"; cat signaltest/sidste_koersel.txt; rm -f signaltest/ny.json; exit 1
+          fi
+
       - name: Commit kurser og portefølje
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add kurser/nasdaq50.json kurser/global.json portefolje/trade-agent-portfolio.json portefolje/rapport.txt 2>/dev/null || true
+          git add kurser/nasdaq50.json kurser/global.json portefolje/trade-agent-portfolio.json portefolje/rapport.txt signaltest/state.json signaltest/rapport.txt 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Intet nyt"
             exit 0

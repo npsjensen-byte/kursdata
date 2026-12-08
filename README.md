@@ -23,3 +23,10 @@ python3 drive_portefolje.py PORTEFØLJE.json kurser/nasdaq50.json UD.json
 
 Regler: signal ved lukning (breakout over 20-dages high med stigende volumen, eller RSI krydser
 op gennem 30), køb ved næste åbning, stop -2 %, mål +4 %, salg ved RSI > 70. Maks 5 positioner.
+
+- `signaltest.py` – Signaltest: papirhandel med fiktive 100.000 kr på de samme signaler, som
+  mobilsiden viser (højst 2 nye om dagen, 5 åbne, limit = luk, stop −2 %, mål +4 %, RSI > 70 og
+  20-dages tidsstop sælger ved næste åbning, 0,25 % omkostning pr. handel). Workflowet kører det
+  efter `global_export.py`. `signaltest/state.json` er sandheden, `signaltest/rapport.txt` er
+  seneste kørsel. Den planlagte Claude-kørsel "Signaltest" kopierer filen til siden "Signaltest"
+  og sætter nyhedsmærker; den kører aldrig kode herfra.
