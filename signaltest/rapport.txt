@@ -1,4 +1,7 @@
 📒 SIGNALTEST (kurser fra 2026-12-08)
-Ingen nye handelsdage siden sidst.
-Åbne: 2/5 · Lukkede: 6 · Træf 66,7 % · Snit +2,74 %
-Portefølje +3,33 % · Verden (ACWI) -0,40 % · Edge +3,73 pct.point
+🟢 Solgt Regeneron Pharmaceuticals – RSI over 70 (solgt ved aabning): +0,4 % (+56 kr)
+⏭️ Cisco Systems ikke købt – aabnede over limit +1 %
+🎯 Nyt signal: Cisco Systems (Breakout, med trend) – limit 117,01 USD
+🎯 Nyt signal: Comcast (Breakout, med trend) – limit 27,31 USD
+Åbne: 1/5 · Lukkede: 7 · Træf 71,4 % · Snit +2,41 %
+Portefølje +3,21 % · Verden (ACWI) +0,07 % · Edge +3,14 pct.point
