@@ -1,19 +1,17 @@
-Behandlede handelsdage: 2026-12-08  (kursdata til 2026-12-08)
+Behandlede handelsdage: 2026-12-09  (kursdata til 2026-12-09)
 
 📊 STATUS
 Marked: op
-Position: 3 aktive (AMGN -0.22 %, CSX -0.83 %, ADP -0.86 %)
+Position: 4 aktive (AMGN -0.05 %, CSX -0.83 %, ADP -0.80 %, CMCSA -0.66 %)
 
 🎯 HANDLING
-2026-12-08 KØB REGN @ 1029.44  stop 1008.85  mål 1070.62
-2026-12-08 KØB CSCO @ 111.98  stop 109.74  mål 116.46
-2026-12-08 SÆLG REGN @ 1060.48 (+3.02 %) - RSI > 70 (momentum vender)
-2026-12-08 SÆLG CSCO @ 116.46 (+4.00 %) - kursmål +4%
-2026-12-08 KØB-SIGNAL CSCO (breakout) luk 117.01 - købes ved næste åbning
-2026-12-08 KØB-SIGNAL CMCSA (breakout) luk 27.31 - købes ved næste åbning
-Venter på køb ved næste åbning: CSCO, CMCSA
+2026-12-09 KØB CSCO @ 116.68  stop 114.35  mål 121.35
+2026-12-09 KØB CMCSA @ 27.35  stop 26.8  mål 28.44
+2026-12-09 SÆLG CSCO @ 120.57 (+3.33 %) - RSI > 70 (momentum vender)
+2026-12-09 KØB-SIGNAL PLTR (breakout) luk 188.41 - købes ved næste åbning
+Venter på køb ved næste åbning: PLTR
 
 📈 RESULTAT
-Dag: +1.47 %   Benchmark: +0.86 % (QQQ)
-Total siden start: -0.01 %   QQQ siden start: -9.72 %
-Edge vs. marked: +9.71 pct.point
+Dag: +0.58 %   Benchmark: +0.61 % (QQQ)
+Total siden start: +0.57 %   QQQ siden start: -9.17 %
+Edge vs. marked: +9.74 pct.point
