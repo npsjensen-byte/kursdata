@@ -1,17 +1,19 @@
-Behandlede handelsdage: 2026-12-09  (kursdata til 2026-12-09)
+Behandlede handelsdage: 2026-12-10  (kursdata til 2026-12-10)
 
 📊 STATUS
-Marked: op
-Position: 4 aktive (AMGN -0.05 %, CSX -0.83 %, ADP -0.80 %, CMCSA -0.66 %)
+Marked: ned
+Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-09 KØB CSCO @ 116.68  stop 114.35  mål 121.35
-2026-12-09 KØB CMCSA @ 27.35  stop 26.8  mål 28.44
-2026-12-09 SÆLG CSCO @ 120.57 (+3.33 %) - RSI > 70 (momentum vender)
-2026-12-09 KØB-SIGNAL PLTR (breakout) luk 188.41 - købes ved næste åbning
-Venter på køb ved næste åbning: PLTR
+2026-12-10 KØB PLTR @ 187.19  stop 183.45  mål 194.68
+2026-12-10 SÆLG AMGN @ 472.54 (-2.00 %) - stop-loss -2%
+2026-12-10 SÆLG ADP @ 318.00 (-2.00 %) - stop-loss -2%
+2026-12-10 SÆLG CMCSA @ 26.80 (-2.01 %) - stop-loss -2%
+2026-12-10 SÆLG PLTR @ 183.45 (-2.00 %) - stop-loss -2%
+2026-12-10 KØB-SIGNAL APP (breakout) luk 438.37 - købes ved næste åbning
+Venter på køb ved næste åbning: APP
 
 📈 RESULTAT
-Dag: +0.58 %   Benchmark: +0.61 % (QQQ)
-Total siden start: +0.57 %   QQQ siden start: -9.17 %
-Edge vs. marked: +9.74 pct.point
+Dag: -1.28 %   Benchmark: -3.23 % (QQQ)
+Total siden start: -0.73 %   QQQ siden start: -12.10 %
+Edge vs. marked: +11.38 pct.point
