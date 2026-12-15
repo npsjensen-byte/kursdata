@@ -1,17 +1,16 @@
-Behandlede handelsdage: 2026-12-11  (kursdata til 2026-12-11)
+Behandlede handelsdage: 2026-12-14  (kursdata til 2026-12-14)
 
 📊 STATUS
-Marked: op
+Marked: ned
 Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-11 KØB APP @ 454.68  stop 445.59  mål 472.87
-2026-12-11 SÆLG APP @ 445.59 (-2.00 %) - stop-loss -2%
-2026-12-11 KØB-SIGNAL SHOP (breakout) luk 161.28 - købes ved næste åbning
-2026-12-11 KØB-SIGNAL META (breakout) luk 687.34 - købes ved næste åbning
-Venter på køb ved næste åbning: SHOP, META
+2026-12-14 KØB SHOP @ 161.25  stop 158.03  mål 167.7
+2026-12-14 KØB META @ 687.56  stop 673.81  mål 715.06
+2026-12-14 SÆLG SHOP @ 167.70 (+4.00 %) - kursmål +4%
+2026-12-14 SÆLG META @ 673.81 (-2.00 %) - stop-loss -2%
 
 📈 RESULTAT
-Dag: -0.40 %   Benchmark: +1.26 % (QQQ)
-Total siden start: -1.12 %   QQQ siden start: -10.99 %
-Edge vs. marked: +9.87 pct.point
+Dag: +0.40 %   Benchmark: -1.37 % (QQQ)
+Total siden start: -0.73 %   QQQ siden start: -12.21 %
+Edge vs. marked: +11.48 pct.point
