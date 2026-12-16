@@ -1,16 +1,13 @@
-Behandlede handelsdage: 2026-12-14  (kursdata til 2026-12-14)
+Behandlede handelsdage: 2026-12-15  (kursdata til 2026-12-15)
 
 📊 STATUS
 Marked: ned
 Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-14 KØB SHOP @ 161.25  stop 158.03  mål 167.7
-2026-12-14 KØB META @ 687.56  stop 673.81  mål 715.06
-2026-12-14 SÆLG SHOP @ 167.70 (+4.00 %) - kursmål +4%
-2026-12-14 SÆLG META @ 673.81 (-2.00 %) - stop-loss -2%
+HOLD - intet klart signal
 
 📈 RESULTAT
-Dag: +0.40 %   Benchmark: -1.37 % (QQQ)
-Total siden start: -0.73 %   QQQ siden start: -12.21 %
-Edge vs. marked: +11.48 pct.point
+Dag: -0.00 %   Benchmark: -0.83 % (QQQ)
+Total siden start: -0.73 %   QQQ siden start: -12.94 %
+Edge vs. marked: +12.22 pct.point
