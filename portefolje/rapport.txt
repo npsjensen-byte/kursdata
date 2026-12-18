@@ -1,15 +1,19 @@
-Behandlede handelsdage: 2026-12-16  (kursdata til 2026-12-16)
+Behandlede handelsdage: 2026-12-17  (kursdata til 2026-12-17)
 
 📊 STATUS
 Marked: op
 Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-16 KØB-SIGNAL MU (breakout) luk 801.79 - købes ved næste åbning
-2026-12-16 KØB-SIGNAL AVGO (breakout) luk 360.68 - købes ved næste åbning
-Venter på køb ved næste åbning: MU, AVGO
+2026-12-17 KØB MU @ 816.30  stop 799.97  mål 848.95
+2026-12-17 KØB AVGO @ 369.91  stop 362.51  mål 384.71
+2026-12-17 SÆLG MU @ 848.95 (+4.00 %) - kursmål +4%
+2026-12-17 SÆLG AVGO @ 384.71 (+4.00 %) - kursmål +4%
+2026-12-17 KØB-SIGNAL MRVL (breakout) luk 176.68 - købes ved næste åbning
+2026-12-17 KØB-SIGNAL WDC (breakout) luk 380.03 - købes ved næste åbning
+Venter på køb ved næste åbning: MRVL, WDC
 
 📈 RESULTAT
-Dag: +0.00 %   Benchmark: +1.98 % (QQQ)
-Total siden start: -0.73 %   QQQ siden start: -11.22 %
-Edge vs. marked: +10.49 pct.point
+Dag: +1.60 %   Benchmark: +4.45 % (QQQ)
+Total siden start: +0.86 %   QQQ siden start: -7.27 %
+Edge vs. marked: +8.13 pct.point
