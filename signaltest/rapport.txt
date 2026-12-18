@@ -1,4 +1,9 @@
 📒 SIGNALTEST (kurser fra 2026-12-17)
-Ingen nye handelsdage siden sidst.
-Åbne: 0/5 · Lukkede: 17 · Træf 41,2 % · Snit +0,45 %
-Portefølje +1,52 % · Verden (ACWI) -2,02 % · Edge +3,54 pct.point
+✅ Købt 3 Rheinmetall til 795,30 EUR (Breakout)
+✅ Købt 41 Saab B til 710,20 SEK (Breakout)
+🔴 Solgt Rheinmetall – stop ramt: -0,5 % (-89 kr)
+🔴 Solgt Saab B – stop ramt: -0,5 % (-96 kr)
+🎯 Nyt signal: Demant (Breakout, med trend) – limit 395,60 DKK
+🎯 Nyt signal: HSBC (RSI-vending, mod trend) – limit 1.176 GBp
+Åbne: 0/5 · Lukkede: 19 · Træf 36,8 % · Snit +0,35 %
+Portefølje +1,34 % · Verden (ACWI) -2,02 % · Edge +3,36 pct.point
