@@ -17,6 +17,7 @@ Regler (samme som Trade agent mobil):
   Breakouts foer vendinger, efter styrke. Hoejst 2 nye pr. dag.
   Limit = close, stop = limit*0.98, maal = limit*1.04.
 Simulering:
+  Signalet skal vaere i datafilen, foer boersen aabner paa koebsdagen; ellers springes det over.
   Dagsordre naeste handelsdag: aabner > limit*1.01 -> springes over;
   aabner <= limit -> koeb til aabning; low <= limit -> koeb til limit; ellers ikke udfyldt.
   Stop og maal ligger som ordrer (low/high). Rammer begge samme dag -> stop.
@@ -26,6 +27,15 @@ Simulering:
 """
 import json, math, sys, os
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
+
+# Marked -> (tidszone, aabningstid) til kontrol af, om et signal var klar foer aabning
+AABNING = {
+    "USA": ("America/New_York", 9, 30),
+    "London": ("Europe/London", 8, 0),
+    "Helsinki": ("Europe/Helsinki", 10, 0),
+}
+AABNING_STD = ("Europe/Copenhagen", 9, 0)  # Norden og resten af Europa
 
 DEFAULT_CFG = {
     "start_capital_dkk": 100000,
@@ -68,6 +78,18 @@ def final_cutoff(g):
     if d.hour >= 21:
         return d.strftime("%Y-%m-%d")
     return (d - timedelta(days=1)).strftime("%Y-%m-%d")
+
+
+def ready_before_open(o, d):
+    """Var signalet i datafilen, foer boersen aabnede paa dato d? Ordrer uden
+    ready_utc (fra foer reglen kom til) regnes som klar."""
+    rdy = o.get("ready_utc")
+    if not rdy:
+        return True
+    tz, h, m = AABNING.get(o.get("market"), AABNING_STD)
+    aabner = datetime.strptime(d, "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=ZoneInfo(tz))
+    klar = datetime.strptime(rdy[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)
+    return klar < aabner
 
 
 def ccy(info):
@@ -205,7 +227,9 @@ class Engine:
                 b = self.px(t, d)
                 lim = o["limit"]
                 reason, fill = None, None
-                if b["open"] > lim * (1 + cfg["skip_gap_pct"] / 100):
+                if not ready_before_open(o, d):
+                    reason = "signal kom efter aabning"
+                elif b["open"] > lim * (1 + cfg["skip_gap_pct"] / 100):
                     reason = "aabnede over limit +1 %"
                 elif b["open"] <= lim:
                     fill = b["open"]
@@ -249,6 +273,7 @@ class Engine:
             take, rest = self.candidates(d, on_d)
             for o in take:
                 o["id"] = o["ticker"] + "@" + d
+                o["ready_utc"] = self.g.get("generated_utc")
                 nt = news.get(o["id"]) or news.get(o["ticker"])
                 if isinstance(nt, dict):
                     o["news"] = nt.get("tag", "ingen")
