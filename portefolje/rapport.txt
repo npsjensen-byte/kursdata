@@ -1,16 +1,15 @@
-Behandlede handelsdage: 2026-12-22  (kursdata til 2026-12-22)
+Behandlede handelsdage: 2026-12-23  (kursdata til 2026-12-23)
 
 📊 STATUS
-Marked: ned
+Marked: op
 Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-22 SÆLG MRVL @ 164.35 (-4.51 %) - stop-loss (gap under stop)
-2026-12-22 SÆLG PLTR @ 202.13 (-2.00 %) - stop-loss -2%
-2026-12-22 KØB-SIGNAL SHOP (breakout) luk 176.01 - købes ved næste åbning
-Venter på køb ved næste åbning: SHOP
+2026-12-23 KØB SHOP droppet - ingen kurs
+2026-12-23 KØB-SIGNAL ISRG (breakout) luk 436.00 - købes ved næste åbning
+Venter på køb ved næste åbning: ISRG
 
 📈 RESULTAT
-Dag: -1.70 %   Benchmark: -1.30 % (QQQ)
-Total siden start: -0.92 %   QQQ siden start: -7.02 %
-Edge vs. marked: +6.09 pct.point
+Dag: +0.00 %   Benchmark: +1.21 % (QQQ)
+Total siden start: -0.92 %   QQQ siden start: -5.90 %
+Edge vs. marked: +4.97 pct.point
