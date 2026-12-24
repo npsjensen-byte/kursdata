@@ -1,15 +1,16 @@
-Behandlede handelsdage: 2026-12-21  (kursdata til 2026-12-21)
+Behandlede handelsdage: 2026-12-22  (kursdata til 2026-12-22)
 
 📊 STATUS
-Marked: sidelæns
-Position: 3 aktive (CSX -0.83 %, MRVL +1.62 %, PLTR +0.38 %)
+Marked: ned
+Position: 1 aktive (CSX -0.83 %)
 
 🎯 HANDLING
-2026-12-21 KØB APP @ 497.81  stop 487.85  mål 517.72
-2026-12-21 KØB PLTR @ 206.26  stop 202.13  mål 214.51
-2026-12-21 SÆLG APP @ 496.16 (-0.33 %) - RSI > 70 (momentum vender)
+2026-12-22 SÆLG MRVL @ 164.35 (-4.51 %) - stop-loss (gap under stop)
+2026-12-22 SÆLG PLTR @ 202.13 (-2.00 %) - stop-loss -2%
+2026-12-22 KØB-SIGNAL SHOP (breakout) luk 176.01 - købes ved næste åbning
+Venter på køb ved næste åbning: SHOP
 
 📈 RESULTAT
-Dag: -0.03 %   Benchmark: +0.01 % (QQQ)
-Total siden start: +0.79 %   QQQ siden start: -5.79 %
-Edge vs. marked: +6.59 pct.point
+Dag: -1.70 %   Benchmark: -1.30 % (QQQ)
+Total siden start: -0.92 %   QQQ siden start: -7.02 %
+Edge vs. marked: +6.09 pct.point
