@@ -1,15 +1,13 @@
-Behandlede handelsdage: 2026-12-23  (kursdata til 2026-12-23)
+Behandlede handelsdage: 2026-12-24  (kursdata til 2026-12-24)
 
 📊 STATUS
 Marked: op
-Position: 1 aktive (CSX -0.83 %)
+Position: 2 aktive (CSX -0.83 %, ISRG +0.19 %)
 
 🎯 HANDLING
-2026-12-23 KØB SHOP droppet - ingen kurs
-2026-12-23 KØB-SIGNAL ISRG (breakout) luk 436.00 - købes ved næste åbning
-Venter på køb ved næste åbning: ISRG
+2026-12-24 KØB ISRG @ 437.45  stop 428.7  mål 454.95
 
 📈 RESULTAT
-Dag: +0.00 %   Benchmark: +1.21 % (QQQ)
-Total siden start: -0.92 %   QQQ siden start: -5.90 %
-Edge vs. marked: +4.97 pct.point
+Dag: +0.04 %   Benchmark: +0.53 % (QQQ)
+Total siden start: -0.89 %   QQQ siden start: -5.40 %
+Edge vs. marked: +4.51 pct.point
