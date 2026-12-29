@@ -1,13 +1,15 @@
-Behandlede handelsdage: 2026-12-24  (kursdata til 2026-12-24)
+Behandlede handelsdage: 2026-12-28  (kursdata til 2026-12-28)
 
 📊 STATUS
-Marked: op
-Position: 2 aktive (CSX -0.83 %, ISRG +0.19 %)
+Marked: ned
+Position: 2 aktive (CSX -0.83 %, ISRG -0.24 %)
 
 🎯 HANDLING
-2026-12-24 KØB ISRG @ 437.45  stop 428.7  mål 454.95
+2026-12-28 KØB-SIGNAL AVGO (breakout) luk 404.12 - købes ved næste åbning
+2026-12-28 KØB-SIGNAL CMCSA (breakout) luk 27.53 - købes ved næste åbning
+Venter på køb ved næste åbning: AVGO, CMCSA
 
 📈 RESULTAT
-Dag: +0.04 %   Benchmark: +0.53 % (QQQ)
-Total siden start: -0.89 %   QQQ siden start: -5.40 %
-Edge vs. marked: +4.51 pct.point
+Dag: -0.09 %   Benchmark: -0.32 % (QQQ)
+Total siden start: -0.97 %   QQQ siden start: -5.70 %
+Edge vs. marked: +4.73 pct.point
