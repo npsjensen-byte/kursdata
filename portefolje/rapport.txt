@@ -1,15 +1,16 @@
-Behandlede handelsdage: 2026-12-28  (kursdata til 2026-12-28)
+Behandlede handelsdage: 2026-12-29  (kursdata til 2026-12-29)
 
 📊 STATUS
 Marked: ned
-Position: 2 aktive (CSX -0.83 %, ISRG -0.24 %)
+Position: 4 aktive (CSX -0.83 %, ISRG -1.13 %, AVGO -0.50 %, CMCSA -0.07 %)
 
 🎯 HANDLING
-2026-12-28 KØB-SIGNAL AVGO (breakout) luk 404.12 - købes ved næste åbning
-2026-12-28 KØB-SIGNAL CMCSA (breakout) luk 27.53 - købes ved næste åbning
-Venter på køb ved næste åbning: AVGO, CMCSA
+2026-12-29 KØB AVGO @ 400.00  stop 392.0  mål 416.0
+2026-12-29 KØB CMCSA @ 27.53  stop 26.98  mål 28.63
+2026-12-29 KØB-SIGNAL FTNT (breakout) luk 208.01 - købes ved næste åbning
+Venter på køb ved næste åbning: FTNT
 
 📈 RESULTAT
-Dag: -0.09 %   Benchmark: -0.32 % (QQQ)
-Total siden start: -0.97 %   QQQ siden start: -5.70 %
-Edge vs. marked: +4.73 pct.point
+Dag: -0.29 %   Benchmark: -0.58 % (QQQ)
+Total siden start: -1.26 %   QQQ siden start: -6.25 %
+Edge vs. marked: +4.99 pct.point
