@@ -1,16 +1,19 @@
-Behandlede handelsdage: 2026-12-29  (kursdata til 2026-12-29)
+Behandlede handelsdage: 2026-12-30  (kursdata til 2026-12-30)
 
 📊 STATUS
 Marked: ned
-Position: 4 aktive (CSX -0.83 %, ISRG -1.13 %, AVGO -0.50 %, CMCSA -0.07 %)
+Position: 2 aktive (CSX -0.83 %, CMCSA -0.58 %)
 
 🎯 HANDLING
-2026-12-29 KØB AVGO @ 400.00  stop 392.0  mål 416.0
-2026-12-29 KØB CMCSA @ 27.53  stop 26.98  mål 28.63
-2026-12-29 KØB-SIGNAL FTNT (breakout) luk 208.01 - købes ved næste åbning
-Venter på køb ved næste åbning: FTNT
+2026-12-30 KØB FTNT @ 212.25  stop 208.0  mål 220.74
+2026-12-30 SÆLG ISRG @ 428.70 (-2.00 %) - stop-loss -2%
+2026-12-30 SÆLG AVGO @ 392.00 (-2.00 %) - stop-loss -2%
+2026-12-30 SÆLG FTNT @ 214.82 (+1.21 %) - RSI > 70 (momentum vender)
+2026-12-30 KØB-SIGNAL FTNT (breakout) luk 214.82 - købes ved næste åbning
+2026-12-30 KØB-SIGNAL PANW (breakout) luk 522.92 - købes ved næste åbning
+Venter på køb ved næste åbning: FTNT, PANW
 
 📈 RESULTAT
-Dag: -0.29 %   Benchmark: -0.58 % (QQQ)
-Total siden start: -1.26 %   QQQ siden start: -6.25 %
-Edge vs. marked: +4.99 pct.point
+Dag: -0.33 %   Benchmark: -0.75 % (QQQ)
+Total siden start: -1.59 %   QQQ siden start: -6.96 %
+Edge vs. marked: +5.36 pct.point
