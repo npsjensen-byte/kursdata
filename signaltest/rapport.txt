@@ -1,6 +1,7 @@
 📒 SIGNALTEST (kurser fra 2026-12-31)
-✅ Købt 13 FTNT til 214,82 USD (Breakout)
-🔴 Solgt FTNT – stop ramt: -2,5 % (-494 kr)
-🎯 Nyt signal: Exxon Mobil (Breakout, mod trend) – limit 163,73 USD
-Åbne: 0/5 · Lukkede: 27 · Træf 33,3 % · Snit +0,27 %
-Portefølje +1,48 % · Verden (ACWI) -1,24 % · Edge +2,72 pct.point
+✅ Købt 148 Rolls-Royce til 1.488 GBp (Breakout)
+🔴 Solgt Rolls-Royce – stop ramt: -1,6 % (-309 kr)
+⏭️ Shell ikke købt – limit ikke ramt
+🎯 Nyt signal: BAE Systems (Breakout, med trend) – limit 2.175 GBp
+Åbne: 0/5 · Lukkede: 28 · Træf 32,1 % · Snit +0,21 %
+Portefølje +1,17 % · Verden (ACWI) -1,24 % · Edge +2,41 pct.point
